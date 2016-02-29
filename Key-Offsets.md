@@ -5,4 +5,4 @@
 |8.116.2       |arm |`86232689dff66f8f852b5a7d210249c6`|`3981334`|
 |8.116.2       |x86 |`d63d22e55015b97247cdc68f0b7b8f73`|`6296568`|
 
-See [[Keys]] for the key values.
+See [[Keys]] for their values.
