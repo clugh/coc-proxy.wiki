@@ -1,3 +1,5 @@
+**Warning:** This page is no longer maintained.  Check the [Issues](https://github.com/clugh/coc-proxy/issues?q=) page for the latest keys and offsets.
+
 |Client Version|Key <sub><sup>_(hexadecimal)_</sup></sub>                         |
 |--------------|------------------------------------------------------------------|
 |8.212.12      |`9b39b440ff6c13ad07b506fc55e37f69856895c3fd5ab35978cdf5e34eb37471`|
