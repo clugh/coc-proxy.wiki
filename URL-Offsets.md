@@ -1,3 +1,5 @@
+**Warning:** This page is no longer maintained.  Check the [Issues](https://github.com/clugh/coc-proxy/issues?q=) page for the latest keys and offsets.
+
 |Client Version|Arch|MD5                               |Offset <sub><sup>_(base 10)_</sup></sub>|
 |--------------|----|----------------------------------|---------|
 |8.212.12      |arm |`669f62b66adc4dee7125440622931461`|`3536282`|
